@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "V3.3.20-20261110",
-  "apkUrl": "https://github.com/300karan-spec/NEURONOVA/releases/download/v3.3.20/neuronova.apk",
-  "changelog": "\u2022 Gravity Sensing Freeze Fix: Eliminated blocking Thread.sleep() calls on UI thread during stop/reset packets\n\u2022 Speedometer Zero Deadzone: Fixed accelerometer noise baseline calculation that previously locked gauge at 21 when level\n\u2022 Throttled Sensor Dispatch: Sensor events optimized to UI delay rate (~60ms) and guarded animation restarts to ensure silky-smooth 60fps operation\n\u2022 Responsive Steering: Re-linked AlbumOrientationEventListener for seamless tilt and steering control",
+  "versionCode": 53,
+  "versionName": "V3.3.21-20261128",
+  "apkUrl": "https://github.com/300karan-spec/NEURONOVA/releases/download/v3.3.21/neuronova.apk",
+  "changelog": "• Camera Fullscreen Exit Crash Fix: Synchronized TextureView surface lifecycle during reparenting to prevent native libhwui SIGSEGV crashes when tapping Exit Fullscreen\n• Live Sensor Telemetry & Sleep Stop Fix: Fixed missing live distance/obstacle/line-tracing data and ensured Follow Me, Avoidance, Infrared Tracing, and Light Tracking stop reliably on device sleep\n• Bluetooth Mode Navigation Fix: Restored opening Robot Modes cleanly after Bluetooth scan animation\n• YOLOv8 Object Detection: Default-ON live detection with auto-healing confidence threshold\n• Firmware v4.0 Sync: Includes custom IR remote keymap, true 90-degree servo centering, and continuous smoke-hold atomizer fix",
   "force": true
 }

@@ -1,7 +1,7 @@
 {
   "versionCode": 52,
   "versionName": "V1.0.1",
-  "apkUrl": "https://github.com/300karan-spec/neuronovaaudiosync/releases/download/v1.0.1/Neuronova_AudioBackup_v1.0.1.apk",
-  "changelog": "• Caller Contact Name Lookup (real contact names in Telegram)\n• Call Direction Detection (Incoming 📥 / Outgoing 📤 / Missed 🚫)\n• Interactive Telegram Inline Buttons (1-tap status, sync, battery, update)\n• One-click OTA Update checking in-app & via Telegram (/update)\n• Seamless 24/7 background upload engine with auto-resume",
+  "apkUrl": "https://github.com/300karan-spec/NEURONOVA/releases/download/v1.0.1/Neuronova_AudioBackup_v1.0.1.apk",
+  "changelog": "• Interactive Telegram Inline Buttons (1-tap status, sync, battery, check OTA)\n• Remote Telegram Control & Live Diagnostics\n• Call Direction & Phone Number Parsing\n• Seamless in-app OTA Update checking & installation\n• Ultra-resilient 24/7 background audio sync engine with multi-parallel uploader",
   "force": false
 }
